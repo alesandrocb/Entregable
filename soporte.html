@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AdVibe - Ayuda y soporte</title>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <a href="perfil.html" class="back" aria-label="Volver">←</a>
+  <span class="logo"><img src="img/logo.png" alt="Logo AdVibe">AdVibe</span>
+  <input type="search" placeholder="Buscar en ayuda..." aria-label="Buscar en ayuda" id="help-search">
+  <span class="sp"></span><button class="ico notification-bell" id="notification-bell" type="button" aria-label="Notificaciones" aria-expanded="false">🔔<span class="notification-count" id="notification-count" hidden>0</span></button><button class="ico user-card-toggle" id="user-card-toggle" type="button" aria-label="Mi información" aria-expanded="false">👤</button>
+</header>
+<section class="user-mini-card" id="user-mini-card" hidden aria-label="Información del usuario">
+  <div class="user-mini-card-head"><strong data-user-card-title>Mi información</strong><button type="button" id="user-card-close" aria-label="Cerrar">×</button></div>
+  <div class="user-mini-avatar">👤</div>
+  <strong class="user-mini-name" id="user-mini-name">Usuario</strong>
+  <div class="user-mini-meta"><span data-user-label-age>Edad</span><b id="user-mini-age">—</b></div>
+  <div class="user-mini-meta"><span data-user-label-country>País</span><b id="user-mini-country">—</b></div>
+</section>
+<nav class="nav">
+  <a href="inicio.html"><b>🏠</b>Inicio</a>
+  <a href="explorar.html"><b>🔍</b>Explorar</a>
+  <a href="favoritos.html"><b>🤍</b>Favoritos</a>
+  <a href="perfil.html" class="on"><b>👤</b>Perfil</a>
+</nav>
+<main class="help-main">
+  <h1 data-i18n="Centro de ayuda">Centro de ayuda</h1>
+  <p class="sub" data-i18n="Encuentra respuestas sobre el uso de AdVibe.">Encuentra respuestas sobre el uso de AdVibe.</p>
+  <section class="help-intro">
+    <h2 data-i18n="¿En qué podemos ayudarte?">¿En qué podemos ayudarte?</h2>
+    <p data-i18n="Revisa las preguntas frecuentes o envíanos tu consulta.">Revisa las preguntas frecuentes o envíanos tu consulta.</p>
+  </section>
+  <h2 data-i18n="Preguntas frecuentes">Preguntas frecuentes</h2>
+  <div class="faq-list" id="faq-list">
+    <details class="faq-item"><summary data-i18n="¿Cómo selecciono mis intereses?">¿Cómo selecciono mis intereses?</summary><p data-i18n="Entra a Perfil, pulsa Mis intereses, marca las categorías que te gustan y presiona Continuar. AdVibe mostrará anuncios relacionados.">Entra a Perfil, pulsa Mis intereses, marca las categorías que te gustan y presiona Continuar. AdVibe mostrará anuncios relacionados.</p></details>
+    <details class="faq-item"><summary data-i18n="¿Cuántos anuncios aparecen por categoría?">¿Cuántos anuncios aparecen por categoría?</summary><p data-i18n="Se muestran hasta seis anuncios por cada categoría seleccionada. Si eliges dos categorías, verás hasta doce anuncios.">Se muestran hasta seis anuncios por cada categoría seleccionada. Si eliges dos categorías, verás hasta doce anuncios.</p></details>
+    <details class="faq-item"><summary data-i18n="¿Cómo guardo o quito un favorito?">¿Cómo guardo o quito un favorito?</summary><p data-i18n="Pulsa el corazón de una tarjeta para guardar el anuncio. Vuelve a pulsarlo para quitarlo. Puedes revisar tus anuncios en Favoritos.">Pulsa el corazón de una tarjeta para guardar el anuncio. Vuelve a pulsarlo para quitarlo. Puedes revisar tus anuncios en Favoritos.</p></details>
+    <details class="faq-item"><summary data-i18n="¿Cómo cambio el idioma?">¿Cómo cambio el idioma?</summary><p data-i18n="Ve a Perfil, abre Idioma y selecciona Español o English. La preferencia se guarda automáticamente.">Ve a Perfil, abre Idioma y selecciona Español o English. La preferencia se guarda automáticamente.</p></details>
+    <details class="faq-item"><summary data-i18n="¿Cómo funciona el buscador?">¿Cómo funciona el buscador?</summary><p data-i18n="Escribe el nombre de un producto o una palabra en el buscador. Los resultados se filtran dentro de la sección en la que estás.">Escribe el nombre de un producto o una palabra en el buscador. Los resultados se filtran dentro de la sección en la que estás.</p></details>
+    <details class="faq-item"><summary data-i18n="¿Puedo desactivar el sonido?">¿Puedo desactivar el sonido?</summary><p data-i18n="Sí. En Perfil, apaga la opción Audio de anuncios. Puedes volver a activarla cuando quieras.">Sí. En Perfil, apaga la opción Audio de anuncios. Puedes volver a activarla cuando quieras.</p></details>
+  </div>
+  <p id="faq-empty" class="empty-state" hidden data-i18n="No encontramos preguntas que coincidan.">No encontramos preguntas que coincidan.</p>
+  <section class="contact-panel">
+    <h2 data-i18n="¿Necesitas más ayuda?">¿Necesitas más ayuda?</h2>
+    <p class="sub" data-i18n="Déjanos tu consulta. Te mostraremos una confirmación para que sepas que quedó registrada en esta demostración.">Déjanos tu consulta. Te mostraremos una confirmación para que sepas que quedó registrada en esta demostración.</p>
+    <form id="support-form">
+      <label for="support-name" data-i18n="Tu nombre">Tu nombre</label>
+      <input id="support-name" name="name" required maxlength="70" placeholder="Escribe tu nombre">
+      <label for="support-email" data-i18n="Correo electrónico">Correo electrónico</label>
+      <input id="support-email" name="email" type="email" required placeholder="nombre@correo.com">
+      <label for="support-topic" data-i18n="Tema de consulta">Tema de consulta</label>
+      <select id="support-topic" name="topic" required>
+        <option value="" data-i18n="Selecciona un tema">Selecciona un tema</option>
+        <option data-i18n="Cuenta y perfil">Cuenta y perfil</option><option data-i18n="Anuncios y favoritos">Anuncios y favoritos</option><option data-i18n="Idioma y configuración">Idioma y configuración</option><option data-i18n="Otro">Otro</option>
+      </select>
+      <label for="support-message" data-i18n="Describe tu consulta">Describe tu consulta</label>
+      <textarea id="support-message" name="message" rows="4" required minlength="10" maxlength="1000" placeholder="Cuéntanos cómo podemos ayudarte..."></textarea>
+      <button class="btn" type="submit" data-i18n="Enviar consulta">Enviar consulta</button>
+      <p id="support-confirmation" class="support-confirmation" role="status" hidden data-i18n="¡Gracias! Tu consulta quedó registrada en esta demostración.">¡Gracias! Tu consulta quedó registrada en esta demostración.</p>
+    </form>
+  </section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>

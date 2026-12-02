@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AdVibe - Perfil</title>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <span class="logo"><img src="img/logo.png" alt="">AdVibe</span>
+  <span class="sp"></span><button class="ico notification-bell" id="notification-bell" type="button" aria-label="Notificaciones" aria-expanded="false">🔔<span class="notification-count" id="notification-count" hidden>0</span></button><button class="ico user-card-toggle" id="user-card-toggle" type="button" aria-label="Mi información" aria-expanded="false">👤</button>
+</header>
+<section class="user-mini-card" id="user-mini-card" hidden aria-label="Información del usuario">
+  <div class="user-mini-card-head"><strong data-user-card-title>Mi información</strong><button type="button" id="user-card-close" aria-label="Cerrar">×</button></div>
+  <div class="user-mini-avatar">👤</div>
+  <strong class="user-mini-name" id="user-mini-name">Usuario</strong>
+  <div class="user-mini-meta"><span data-user-label-age>Edad</span><b id="user-mini-age">—</b></div>
+  <div class="user-mini-meta"><span data-user-label-country>País</span><b id="user-mini-country">—</b></div>
+</section>
+<nav class="nav">
+  <a href="inicio.html"><b>🏠</b>Inicio</a>
+  <a href="explorar.html"><b>🔍</b>Explorar</a>
+  <a href="favoritos.html"><b>🤍</b>Favoritos</a>
+  <a href="perfil.html" class="on"><b>👤</b>Perfil</a>
+</nav>
+<main>
+  <h1>👤 Mi perfil</h1>
+  <p class="sub">Ajusta la app a tu gusto.</p>
+  <section class="profile-name-panel">
+    <label for="profile-name" data-i18n="Nombre de usuario">Nombre de usuario</label>
+    <p class="sub" data-i18n="Escribe el nombre que quieres que aparezca en AdVibe.">Escribe el nombre que quieres que aparezca en AdVibe.</p>
+    <div class="profile-name-controls">
+      <input id="profile-name" type="text" maxlength="30" placeholder="Tu nombre" autocomplete="nickname">
+      <button id="save-profile-name" class="btn" type="button" data-i18n="Guardar nombre">Guardar nombre</button>
+    </div>
+    <p id="profile-name-status" class="profile-name-status" role="status" aria-live="polite"></p>
+  </section>
+  <section class="profile-name-panel profile-details-panel">
+    <h2 data-i18n="Datos personales">Datos personales</h2>
+    <p class="sub" data-i18n="Completa tu país y edad para personalizar tu perfil.">Completa tu país y edad para personalizar tu perfil.</p>
+    <div class="profile-fields-grid">
+      <label for="profile-country" data-i18n="País">País</label>
+      <select id="profile-country" class="profile-country-select" autocomplete="country-name" aria-label="Selecciona tu país">
+        <option value="">🌍 Selecciona tu país</option>
+<option value="AF" data-country="Afganistán">🇦🇫 Afganistán</option>
+<option value="AL" data-country="Albania">🇦🇱 Albania</option>
+<option value="DZ" data-country="Argelia">🇩🇿 Argelia</option>
+<option value="AD" data-country="Andorra">🇦🇩 Andorra</option>
+<option value="AO" data-country="Angola">🇦🇴 Angola</option>
+<option value="AG" data-country="Antigua y Barbuda">🇦🇬 Antigua y Barbuda</option>
+<option value="AR" data-country="Argentina">🇦🇷 Argentina</option>
+<option value="AM" data-country="Armenia">🇦🇲 Armenia</option>
+<option value="AU" data-country="Australia">🇦🇺 Australia</option>
+<option value="AT" data-country="Austria">🇦🇹 Austria</option>
+<option value="AZ" data-country="Azerbaiyán">🇦🇿 Azerbaiyán</option>
+<option value="BS" data-country="Bahamas">🇧🇸 Bahamas</option>
+<option value="BH" data-country="Baréin">🇧🇭 Baréin</option>
+<option value="BD" data-country="Bangladés">🇧🇩 Bangladés</option>
+<option value="BB" data-country="Barbados">🇧🇧 Barbados</option>
+<option value="BY" data-country="Bielorrusia">🇧🇾 Bielorrusia</option>
+<option value="BE" data-country="Bélgica">🇧🇪 Bélgica</option>
+<option value="BZ" data-country="Belice">🇧🇿 Belice</option>
+<option value="BJ" data-country="Benín">🇧🇯 Benín</option>
+<option value="BT" data-country="Bután">🇧🇹 Bután</option>
+<option value="BO" data-country="Bolivia">🇧🇴 Bolivia</option>
+<option value="BA" data-country="Bosnia y Herzegovina">🇧🇦 Bosnia y Herzegovina</option>
+<option value="BW" data-country="Botsuana">🇧🇼 Botsuana</option>
+<option value="BR" data-country="Brasil">🇧🇷 Brasil</option>
+<option value="BN" data-country="Brunéi">🇧🇳 Brunéi</option>
+<option value="BG" data-country="Bulgaria">🇧🇬 Bulgaria</option>
+<option value="BF" data-country="Burkina Faso">🇧🇫 Burkina Faso</option>
+<option value="BI" data-country="Burundi">🇧🇮 Burundi</option>
+<option value="CV" data-country="Cabo Verde">🇨🇻 Cabo Verde</option>
+<option value="KH" data-country="Camboya">🇰🇭 Camboya</option>
+<option value="CM" data-country="Camerún">🇨🇲 Camerún</option>
+<option value="CA" data-country="Canadá">🇨🇦 Canadá</option>
+<option value="CF" data-country="República Centroafricana">🇨🇫 República Centroafricana</option>
+<option value="TD" data-country="Chad">🇹🇩 Chad</option>
+<option value="CL" data-country="Chile">🇨🇱 Chile</option>
+<option value="CN" data-country="China">🇨🇳 China</option>
+<option value="CO" data-country="Colombia">🇨🇴 Colombia</option>
+<option value="KM" data-country="Comoras">🇰🇲 Comoras</option>
+<option value="CG" data-country="Congo">🇨🇬 Congo</option>
+<option value="CD" data-country="República Democrática del Congo">🇨🇩 República Democrática del Congo</option>
+<option value="CR" data-country="Costa Rica">🇨🇷 Costa Rica</option>
+<option value="CI" data-country="Côte d’Ivoire">🇨🇮 Côte d’Ivoire</option>
+<option value="HR" data-country="Croacia">🇭🇷 Croacia</option>
+<option value="CU" data-country="Cuba">🇨🇺 Cuba</option>
+<option value="CY" data-country="Chipre">🇨🇾 Chipre</option>
+<option value="CZ" data-country="Chequia">🇨🇿 Chequia</option>
+<option value="DK" data-country="Dinamarca">🇩🇰 Dinamarca</option>
+<option value="DJ" data-country="Yibuti">🇩🇯 Yibuti</option>
+<option value="DM" data-country="Dominica">🇩🇲 Dominica</option>
+<option value="DO" data-country="República Dominicana">🇩🇴 República Dominicana</option>
+<option value="EC" data-country="Ecuador">🇪🇨 Ecuador</option>
+<option value="EG" data-country="Egipto">🇪🇬 Egipto</option>
+<option value="SV" data-country="El Salvador">🇸🇻 El Salvador</option>
+<option value="GQ" data-country="Guinea Ecuatorial">🇬🇶 Guinea Ecuatorial</option>
+<option value="ER" data-country="Eritrea">🇪🇷 Eritrea</option>
+<option value="EE" data-country="Estonia">🇪🇪 Estonia</option>
+<option value="SZ" data-country="Esuatini">🇸🇿 Esuatini</option>
+<option value="ET" data-country="Etiopía">🇪🇹 Etiopía</option>
+<option value="FJ" data-country="Fiyi">🇫🇯 Fiyi</option>
+<option value="FI" data-country="Finlandia">🇫🇮 Finlandia</option>
+<option value="FR" data-country="Francia">🇫🇷 Francia</option>
+<option value="GA" data-country="Gabón">🇬🇦 Gabón</option>
+<option value="GM" data-country="Gambia">🇬🇲 Gambia</option>
+<option value="GE" data-country="Georgia">🇬🇪 Georgia</option>
+<option value="DE" data-country="Alemania">🇩🇪 Alemania</option>
+<option value="GH" data-country="Ghana">🇬🇭 Ghana</option>
+<option value="GR" data-country="Grecia">🇬🇷 Grecia</option>
+<option value="GD" data-country="Granada">🇬🇩 Granada</option>
+<option value="GT" data-country="Guatemala">🇬🇹 Guatemala</option>
+<option value="GN" data-country="Guinea">🇬🇳 Guinea</option>
+<option value="GW" data-country="Guinea-Bisáu">🇬🇼 Guinea-Bisáu</option>
+<option value="GY" data-country="Guyana">🇬🇾 Guyana</option>
+<option value="HT" data-country="Haití">🇭🇹 Haití</option>
+<option value="HN" data-country="Honduras">🇭🇳 Honduras</option>
+<option value="HU" data-country="Hungría">🇭🇺 Hungría</option>
+<option value="IS" data-country="Islandia">🇮🇸 Islandia</option>
+<option value="IN" data-country="India">🇮🇳 India</option>
+<option value="ID" data-country="Indonesia">🇮🇩 Indonesia</option>
+<option value="IR" data-country="Irán">🇮🇷 Irán</option>
+<option value="IQ" data-country="Irak">🇮🇶 Irak</option>
+<option value="IE" data-country="Irlanda">🇮🇪 Irlanda</option>
+<option value="IL" data-country="Israel">🇮🇱 Israel</option>
+<option value="IT" data-country="Italia">🇮🇹 Italia</option>
+<option value="JM" data-country="Jamaica">🇯🇲 Jamaica</option>
+<option value="JP" data-country="Japón">🇯🇵 Japón</option>
+<option value="JO" data-country="Jordania">🇯🇴 Jordania</option>
+<option value="KZ" data-country="Kazajistán">🇰🇿 Kazajistán</option>
+<option value="KE" data-country="Kenia">🇰🇪 Kenia</option>
+<option value="KI" data-country="Kiribati">🇰🇮 Kiribati</option>
+<option value="KP" data-country="Corea del Norte">🇰🇵 Corea del Norte</option>
+<option value="KR" data-country="Corea del Sur">🇰🇷 Corea del Sur</option>
+<option value="KW" data-country="Kuwait">🇰🇼 Kuwait</option>
+<option value="KG" data-country="Kirguistán">🇰🇬 Kirguistán</option>
+<option value="LA" data-country="Laos">🇱🇦 Laos</option>
+<option value="LV" data-country="Letonia">🇱🇻 Letonia</option>
+<option value="LB" data-country="Líbano">🇱🇧 Líbano</option>
+<option value="LS" data-country="Lesoto">🇱🇸 Lesoto</option>
+<option value="LR" data-country="Liberia">🇱🇷 Liberia</option>
+<option value="LY" data-country="Libia">🇱🇾 Libia</option>
+<option value="LI" data-country="Liechtenstein">🇱🇮 Liechtenstein</option>
+<option value="LT" data-country="Lituania">🇱🇹 Lituania</option>
+<option value="LU" data-country="Luxemburgo">🇱🇺 Luxemburgo</option>
+<option value="MG" data-country="Madagascar">🇲🇬 Madagascar</option>
+<option value="MW" data-country="Malaui">🇲🇼 Malaui</option>
+<option value="MY" data-country="Malasia">🇲🇾 Malasia</option>
+<option value="MV" data-country="Maldivas">🇲🇻 Maldivas</option>
+<option value="ML" data-country="Mali">🇲🇱 Mali</option>
+<option value="MT" data-country="Malta">🇲🇹 Malta</option>
+<option value="MH" data-country="Islas Marshall">🇲🇭 Islas Marshall</option>
+<option value="MR" data-country="Mauritania">🇲🇷 Mauritania</option>
+<option value="MU" data-country="Mauricio">🇲🇺 Mauricio</option>
+<option value="MX" data-country="México">🇲🇽 México</option>
+<option value="FM" data-country="Micronesia">🇫🇲 Micronesia</option>
+<option value="MD" data-country="Moldavia">🇲🇩 Moldavia</option>
+<option value="MC" data-country="Mónaco">🇲🇨 Mónaco</option>
+<option value="MN" data-country="Mongolia">🇲🇳 Mongolia</option>
+<option value="ME" data-country="Montenegro">🇲🇪 Montenegro</option>
+<option value="MA" data-country="Marruecos">🇲🇦 Marruecos</option>
+<option value="MZ" data-country="Mozambique">🇲🇿 Mozambique</option>
+<option value="MM" data-country="Myanmar (Birmania)">🇲🇲 Myanmar (Birmania)</option>
+<option value="NA" data-country="Namibia">🇳🇦 Namibia</option>
+<option value="NR" data-country="Nauru">🇳🇷 Nauru</option>
+<option value="NP" data-country="Nepal">🇳🇵 Nepal</option>
+<option value="NL" data-country="Países Bajos">🇳🇱 Países Bajos</option>
+<option value="NZ" data-country="Nueva Zelanda">🇳🇿 Nueva Zelanda</option>
+<option value="NI" data-country="Nicaragua">🇳🇮 Nicaragua</option>
+<option value="NE" data-country="Níger">🇳🇪 Níger</option>
+<option value="NG" data-country="Nigeria">🇳🇬 Nigeria</option>
+<option value="MK" data-country="Macedonia del Norte">🇲🇰 Macedonia del Norte</option>
+<option value="NO" data-country="Noruega">🇳🇴 Noruega</option>
+<option value="OM" data-country="Omán">🇴🇲 Omán</option>
+<option value="PK" data-country="Pakistán">🇵🇰 Pakistán</option>
+<option value="PW" data-country="Palaos">🇵🇼 Palaos</option>
+<option value="PA" data-country="Panamá">🇵🇦 Panamá</option>
+<option value="PG" data-country="Papúa Nueva Guinea">🇵🇬 Papúa Nueva Guinea</option>
+<option value="PY" data-country="Paraguay">🇵🇾 Paraguay</option>
+<option value="PE" data-country="Perú">🇵🇪 Perú</option>
+<option value="PH" data-country="Filipinas">🇵🇭 Filipinas</option>
+<option value="PL" data-country="Polonia">🇵🇱 Polonia</option>
+<option value="PT" data-country="Portugal">🇵🇹 Portugal</option>
+<option value="QA" data-country="Catar">🇶🇦 Catar</option>
+<option value="RO" data-country="Rumanía">🇷🇴 Rumanía</option>
+<option value="RU" data-country="Rusia">🇷🇺 Rusia</option>
+<option value="RW" data-country="Ruanda">🇷🇼 Ruanda</option>
+<option value="KN" data-country="San Cristóbal y Nieves">🇰🇳 San Cristóbal y Nieves</option>
+<option value="LC" data-country="Santa Lucía">🇱🇨 Santa Lucía</option>
+<option value="VC" data-country="San Vicente y las Granadinas">🇻🇨 San Vicente y las Granadinas</option>
+<option value="WS" data-country="Samoa">🇼🇸 Samoa</option>
+<option value="SM" data-country="San Marino">🇸🇲 San Marino</option>
+<option value="ST" data-country="Santo Tomé y Príncipe">🇸🇹 Santo Tomé y Príncipe</option>
+<option value="SA" data-country="Arabia Saudí">🇸🇦 Arabia Saudí</option>
+<option value="SN" data-country="Senegal">🇸🇳 Senegal</option>
+<option value="RS" data-country="Serbia">🇷🇸 Serbia</option>
+<option value="SC" data-country="Seychelles">🇸🇨 Seychelles</option>
+<option value="SL" data-country="Sierra Leona">🇸🇱 Sierra Leona</option>
+<option value="SG" data-country="Singapur">🇸🇬 Singapur</option>
+<option value="SK" data-country="Eslovaquia">🇸🇰 Eslovaquia</option>
+<option value="SI" data-country="Eslovenia">🇸🇮 Eslovenia</option>
+<option value="SB" data-country="Islas Salomón">🇸🇧 Islas Salomón</option>
+<option value="SO" data-country="Somalia">🇸🇴 Somalia</option>
+<option value="ZA" data-country="Sudáfrica">🇿🇦 Sudáfrica</option>
+<option value="SS" data-country="Sudán del Sur">🇸🇸 Sudán del Sur</option>
+<option value="ES" data-country="España">🇪🇸 España</option>
+<option value="LK" data-country="Sri Lanka">🇱🇰 Sri Lanka</option>
+<option value="SD" data-country="Sudán">🇸🇩 Sudán</option>
+<option value="SR" data-country="Surinam">🇸🇷 Surinam</option>
+<option value="SE" data-country="Suecia">🇸🇪 Suecia</option>
+<option value="CH" data-country="Suiza">🇨🇭 Suiza</option>
+<option value="SY" data-country="Siria">🇸🇾 Siria</option>
+<option value="TJ" data-country="Tayikistán">🇹🇯 Tayikistán</option>
+<option value="TZ" data-country="Tanzania">🇹🇿 Tanzania</option>
+<option value="TH" data-country="Tailandia">🇹🇭 Tailandia</option>
+<option value="TL" data-country="Timor-Leste">🇹🇱 Timor-Leste</option>
+<option value="TG" data-country="Togo">🇹🇬 Togo</option>
+<option value="TO" data-country="Tonga">🇹🇴 Tonga</option>
+<option value="TT" data-country="Trinidad y Tobago">🇹🇹 Trinidad y Tobago</option>
+<option value="TN" data-country="Túnez">🇹🇳 Túnez</option>
+<option value="TR" data-country="Turquía">🇹🇷 Turquía</option>
+<option value="TM" data-country="Turkmenistán">🇹🇲 Turkmenistán</option>
+<option value="TV" data-country="Tuvalu">🇹🇻 Tuvalu</option>
+<option value="UG" data-country="Uganda">🇺🇬 Uganda</option>
+<option value="UA" data-country="Ucrania">🇺🇦 Ucrania</option>
+<option value="AE" data-country="Emiratos Árabes Unidos">🇦🇪 Emiratos Árabes Unidos</option>
+<option value="GB" data-country="Reino Unido">🇬🇧 Reino Unido</option>
+<option value="US" data-country="Estados Unidos">🇺🇸 Estados Unidos</option>
+<option value="UY" data-country="Uruguay">🇺🇾 Uruguay</option>
+<option value="UZ" data-country="Uzbekistán">🇺🇿 Uzbekistán</option>
+<option value="VU" data-country="Vanuatu">🇻🇺 Vanuatu</option>
+<option value="VE" data-country="Venezuela">🇻🇪 Venezuela</option>
+<option value="VN" data-country="Vietnam">🇻🇳 Vietnam</option>
+<option value="YE" data-country="Yemen">🇾🇪 Yemen</option>
+<option value="ZM" data-country="Zambia">🇿🇲 Zambia</option>
+<option value="ZW" data-country="Zimbabue">🇿🇼 Zimbabue</option>
+<option value="PS" data-country="Territorios Palestinos">🇵🇸 Territorios Palestinos</option>
+<option value="VA" data-country="Ciudad del Vaticano">🇻🇦 Ciudad del Vaticano</option>
+      </select>
+      <label for="profile-age" data-i18n="Edad">Edad</label>
+      <input id="profile-age" type="number" min="1" max="120" inputmode="numeric" placeholder="Escribe tu edad">
+    </div>
+    <button id="save-profile-details" class="btn" type="button" data-i18n="Guardar datos">Guardar datos</button>
+    <p id="profile-details-status" class="profile-name-status" role="status" aria-live="polite"></p>
+  </section>
+  <div class="row"><div><b>Audio de anuncios</b><small>Activa o desactiva el sonido.</small></div><input class="sw" id="audio" type="checkbox" checked></div>
+  <div class="row"><div><b>Tamaño de texto</b><small>Elige cómo quieres ver el texto.</small></div>
+    <div class="sizes"><button data-s="14">A</button><button data-s="16" class="on">Aa</button><button data-s="19">AA</button></div>
+  </div>
+  <div class="row"><div><b>Notificaciones</b><small>Recibe novedades y ofertas.</small></div><input class="sw" id="notificaciones" type="checkbox" checked></div>
+  <div class="row"><div><b>Mis intereses</b><small>Gestiona tus categorías.</small></div><a href="intereses.html">›</a></div>
+  <div class="row language-row"><div><b data-i18n="Idioma">Idioma</b><small data-i18n="Selecciona el idioma de la aplicación.">Selecciona el idioma de la aplicación.</small></div><select id="language-select" class="language-select" aria-label="Seleccionar idioma"><option value="es">Español</option><option value="en">English</option></select></div>
+  <a class="row support-link" href="soporte.html"><div><b>Ayuda y soporte</b><small>Preguntas frecuentes y contacto.</small></div><span aria-hidden="true">›</span></a>
+  <a class="btn out" href="index.html" id="cerrar-sesion">Cerrar sesión</a>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>

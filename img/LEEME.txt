@@ -1,0 +1,15 @@
+IMÁGENES DE ADVIBE
+48 imágenes, 6 por categoría.
+Las rutas están conectadas desde js/app.js.
+
+Carpetas:
+tecnologia/
+moda/
+comida/
+deportes/
+viajes/
+hogar/
+salud/
+entretenimiento/
+
+Los nombres de archivo incluyen el código de categoría y el producto.

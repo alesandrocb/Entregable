@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AdVibe - Inicio</title>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <span class="logo"><img src="img/logo.png" alt="">AdVibe</span>
+  <input type="search" placeholder="Buscar anuncios..." aria-label="Buscar">
+  <span class="sp"></span><button class="ico notification-bell" id="notification-bell" type="button" aria-label="Notificaciones" aria-expanded="false">🔔<span class="notification-count" id="notification-count" hidden>0</span></button><button class="ico user-card-toggle" id="user-card-toggle" type="button" aria-label="Mi información" aria-expanded="false">👤</button>
+</header>
+<section class="user-mini-card" id="user-mini-card" hidden aria-label="Información del usuario">
+  <div class="user-mini-card-head"><strong data-user-card-title>Mi información</strong><button type="button" id="user-card-close" aria-label="Cerrar">×</button></div>
+  <div class="user-mini-avatar">👤</div>
+  <strong class="user-mini-name" id="user-mini-name">Usuario</strong>
+  <div class="user-mini-meta"><span data-user-label-age>Edad</span><b id="user-mini-age">—</b></div>
+  <div class="user-mini-meta"><span data-user-label-country>País</span><b id="user-mini-country">—</b></div>
+</section>
+<nav class="nav">
+  <a href="inicio.html" class="on"><b>🏠</b>Inicio</a>
+  <a href="explorar.html"><b>🔍</b>Explorar</a>
+  <a href="favoritos.html"><b>🤍</b>Favoritos</a>
+  <a href="perfil.html"><b>👤</b>Perfil</a>
+</nav>
+<main>
+  <h1 id="home-greeting">¡Hola, Usuario!</h1>
+  <p class="sub">Aquí tienes anuncios especiales para ti.</p>
+  <h2>Para ti</h2>
+  <div class="grid" id="para-ti"></div>
+  <div class="banner">
+    <h2>20% en tecnología</h2>
+    <p>Ofertas por tiempo limitado en audio, relojes y laptops.</p>
+  </div>
+  <h2>Ofertas del día</h2>
+  <div class="grid g4">
+    <article class="card"><div class="media"><a href="detalle.html?anuncio=ropa"><img src="img/ropa.jpg" alt="Ropa Urbana"></a><button class="snd" aria-label="Escuchar anuncio">🔊</button></div><a class="info" href="detalle.html?anuncio=ropa"><h3>Ropa Urbana</h3><p>Estilo y comodidad para ti.</p></a><button class="fav-toggle" data-fav="ropa" aria-label="Guardar favorito">♡</button></article>
+    <article class="card"><div class="media"><a href="detalle.html?anuncio=laptop"><img src="img/laptop.jpg" alt="Laptop Ultra"></a><button class="snd" aria-label="Escuchar anuncio">🔊</button></div><a class="info" href="detalle.html?anuncio=laptop"><h3>Laptop Ultra</h3><p>Potencia ligera para trabajar y crear.</p></a><button class="fav-toggle" data-fav="laptop" aria-label="Guardar favorito">♡</button></article>
+    <article class="card"><div class="media"><a href="detalle.html?anuncio=burger"><img src="img/hamburguesa.jpg" alt="Burger House"></a><button class="snd" aria-label="Escuchar anuncio">🔊</button></div><a class="info" href="detalle.html?anuncio=burger"><h3>Burger House</h3><p>Sabor casero, listo en minutos.</p></a><button class="fav-toggle" data-fav="burger" aria-label="Guardar favorito">♡</button></article>
+    <article class="card"><div class="media"><a href="detalle.html?anuncio=camara"><img src="img/camara.jpg" alt="Cámara Vlog Z"></a><button class="snd" aria-label="Escuchar anuncio">🔊</button></div><a class="info" href="detalle.html?anuncio=camara"><h3>Cámara Vlog Z</h3><p>Graba en 4K donde quieras.</p></a><button class="fav-toggle" data-fav="camara" aria-label="Guardar favorito">♡</button></article>
+  </div>
+  <footer class="site-credit">Diseñado por Claudio Alesandro Cuellar</footer>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
